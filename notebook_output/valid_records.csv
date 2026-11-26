@@ -1,0 +1,12 @@
+record_id,category,amount,region,status
+1,Education,100.0,North,Active
+2,Education,200.0,South,Active
+3,Technology,150.0,West,Active
+4,Technology,300.0,North,Active
+5,Technology,250.0,South,Active
+6,Health,180.0,West,Active
+7,Health,400.0,North,Active
+8,Education,350.0,South,Active
+9,Education,500.0,West,New
+10,Health,450.0,North,New
+11,Technology,600.0,South,New

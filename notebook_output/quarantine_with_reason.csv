@@ -1,0 +1,2 @@
+record_id,category,amount,region,status,quarantine_reason
+12,Education,,West,New,Missing or invalid required value

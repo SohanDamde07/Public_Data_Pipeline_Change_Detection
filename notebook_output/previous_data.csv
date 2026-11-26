@@ -1,0 +1,11 @@
+record_id,category,amount,region
+1,Education,100,North
+2,Education,200,South
+3,Education,150,West
+4,Technology,300,North
+5,Technology,250,South
+6,Health,180,West
+7,Health,400,North
+8,Education,350,South
+9,Technology,500,West
+10,Health,450,North
